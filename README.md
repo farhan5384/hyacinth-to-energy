@@ -2,8 +2,8 @@
 
 A web prototype for turning water hyacinth, an invasive aquatic plant, into hydrochar fuel through hydrothermal carbonization (HTC).
 
-> **Second Prize**, 2nd ISETS-ESCAP & 3rd ISETS Global Competition of Youth Voice on Energy Transition (2025)
-> Project: *Hyacinth to Energy: Scalable HTC Biofuel for Clean Power & Ecosystem Revival*
+> **Second Prize**, 2nd ISETS-ESCAP & 3rd ISETS Global Competition of Youth Voice on Energy Transition (2025)\
+> Project: *Hyacinth to Energy: Scalable HTC Biofuel for Clean Power & Ecosystem Revival*\
 > Team **Veni Vidi Vici** · [Competition results](https://isets.org/youth-competition-2025/)
 
 ![Home](screenshots/home.jpg)
