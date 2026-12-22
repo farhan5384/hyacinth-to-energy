@@ -1,12 +1,24 @@
 # EcoChar: Water Hyacinth to Clean Energy
 
-A web prototype for turning water hyacinth, an invasive aquatic plant, into hydrochar fuel through hydrothermal carbonization (HTC).
+A web prototype for turning water hyacinth, an invasive aquatic plant, into hydrochar fuel through hydrothermal carbonization (HTC). It brings supplier collection, transport planning, yield estimation and a farmer portal into one platform.
 
-> **Second Prize**, 2nd ISETS-ESCAP & 3rd ISETS Global Competition of Youth Voice on Energy Transition (2025)\
+> 🏆 **Second Prize (Global)**, 2nd ISETS-ESCAP & 3rd ISETS Global Competition of Youth Voice on Energy Transition, 2025\
 > Project: *Hyacinth to Energy: Scalable HTC Biofuel for Clean Power & Ecosystem Revival*\
-> Team **Veni Vidi Vici** · [Competition results](https://isets.org/youth-competition-2025/)
+> Team **Veni Vidi Vici**, BUET · [Competition results](https://isets.org/youth-competition-2025/)
+
+**Jump to:** [Why it matters](#why-it-matters) · [Features](#features) · [Run locally](#run-locally) · [Team](#team-veni-vidi-vici)
 
 ![Home](screenshots/home.jpg)
+
+## Why it matters
+
+- **A problem:** water hyacinth chokes rivers, canals and wetlands
+- **A resource:** HTC can turn the wet biomass into a solid fuel without drying it first
+- **A livelihood:** collecting it can create income for local communities
+
+## Achievement
+
+Our project won Second Prize among 105 projects, with a fully funded trip to UN-ESCAP headquarters in Bangkok.
 
 ## Features
 
